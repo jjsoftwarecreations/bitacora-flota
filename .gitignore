@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+*.spec
+
+# Datos propios: nunca se publican
+*.db
+respaldos/
